@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+lammaenv/
+.env
+.ipynb_checkpoints/
+*.bin
+*.pkl
+Falcon1b_Experiments/
+falcon1b_chanakya_ft/
+llama1b_chanakya_ft/
+Lamma_experiments/
+.vscode/
+data/

@@ -1,0 +1,15 @@
+transformers>=4.35.0
+accelerate
+torch
+sentence-transformers
+faiss-cpu
+flask
+flask-cors
+pandas
+numpy
+tqdm
+bitsandbytes
+peft
+
+
+python-dotenv

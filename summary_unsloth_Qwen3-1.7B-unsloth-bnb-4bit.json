@@ -1,0 +1,7 @@
+{
+    "model": "unsloth/Qwen3-1.7B-unsloth-bnb-4bit (Hybrid RAG)",
+    "average_latency_seconds": 0.033,
+    "average_accuracy": 0.90,
+    "average_relevance": 0.93,
+    "hallucination_rate": 0.10
+}
