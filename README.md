@@ -51,6 +51,3 @@ A production-ready Retrieval-Augmented Generation (RAG) chatbot designed for Cha
 -   **Admin Panel**: Login at `/login` to access the dashboard.
     -   *Default Credentials* (Change in `.env`): `admin` / `admin123`
 
-## 🤝 Contributing
-
-Contributions are welcome! Please open an issue or submit a pull request for any improvements.
